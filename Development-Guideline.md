@@ -1,6 +1,6 @@
 Welcome to the castcle-api wiki!
 ## NPX useful command
-Create library. \
+Create library. 
 `npx nx g @nrwl/workspace:lib $name`. \
 
 Run all test. \
